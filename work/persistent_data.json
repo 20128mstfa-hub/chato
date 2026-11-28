@@ -243,19 +243,7 @@
     }
   ],
   "friendRequests": [],
-  "messages": [
-    {
-      "id": "81f4947b-bdfc-4396-87dd-0dec9b39a123",
-      "from": "admin@chato.system",
-      "fromName": "إدارة Chato",
-      "to": "mo.mstfa.85@gmail.com",
-      "type": "admin_notice",
-      "readonly": true,
-      "text": "يرج استخدام حسابك او ايما الحظر",
-      "expiresAt": 1795900292009,
-      "createdAt": 1795813892009
-    }
-  ],
+  "messages": [],
   "aiUsage": [
     {
       "email": "2012.8.mstfa@gmail.com",
